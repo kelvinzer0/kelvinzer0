@@ -8,15 +8,16 @@
 | 57073 | ETH | Ink |
 | 42161 | ETH | Arbitrum One |
 | 143 | MON | Monad |
-| 43114 | AVAX | Avalanche C-Chain |
 | 10 | ETH | OP Mainnet |
+| 43114 | AVAX | Avalanche C-Chain |
 | 5042 | arc | Arc |
 | 137 | Polygon | Polygon Mainnet |
 | 9745 | Plasma | Plasma Mainnet |
-| 14 | FLR | Flare Mainnet |
 | 196 | X Layer | X Layer Mainnet |
-| 5000 | ETH | Mantle |
+| 6714 | ANUBIS | ANUBIS Mainnet |
 | 988 | stable | Stable Mainnet |
+| 14 | FLR | Flare Mainnet |
+| 5000 | ETH | Mantle |
 | 1672 | Pharos | Pharos Mainnet |
 | 4217 | Tempo | Tempo Mainnet |
 | 100 | GNO | Gnosis |
@@ -24,133 +25,132 @@
 | 2818 | ETH | Morph |
 | 747474 | katana | katana |
 | 80094 | Berachain | Berachain |
-| 30 | Rootstock | Rootstock Mainnet |
 | 31612 | Mezo | Mezo |
-| 369 | PLS | PulseChain |
+| 30 | Rootstock | Rootstock Mainnet |
 | 295 | Hedera | Hedera Mainnet |
-| 222222 | HDX | Hydration |
-| 1329 | Sei | Sei Network |
-| 59144 | ETH | Linea |
+| 369 | PLS | PulseChain |
 | 98866 | PLUME | Plume Mainnet |
+| 59144 | ETH | Linea |
 | 252 | FRAX | Fraxtal |
+| 1329 | Sei | Sei Network |
 | 130 | ETH | Unichain |
-| 314 | FIL | Filecoin - Mainnet |
-| 146 | sonic | Sonic Mainnet |
 | 42793 | Etherlink | Etherlink Mainnet |
+| 146 | sonic | Sonic Mainnet |
 | 8217 | KAIA | Kaia Mainnet |
+| 222222 | HDX | Hydration |
+| 314 | FIL | Filecoin - Mainnet |
 | 42220 | CELO | Celo Mainnet |
 | 25363 | FLUENT | Fluent |
 | 2222 | KAVA | Kava |
 | 747 | Flow | Flow EVM Mainnet |
 | 4114 | Citrea | Citrea Mainnet |
 | 13371 | Immutable zkEVM | Immutable zkEVM |
-| 324 | ETH | zkSync Mainnet |
-| 1868 | ETH | Soneium |
 | 1729 | Reya | Reya Network |
-| 996 | Bifrost | Bifrost Polkadot Mainnet |
+| 1868 | ETH | Soneium |
+| 324 | ETH | zkSync Mainnet |
 | 4326 | MEGA | MegaETH |
-| 50 | XDC | XDC Network |
+| 996 | Bifrost | Bifrost Polkadot Mainnet |
 | 2020 | RON | Ronin |
+| 50 | XDC | XDC Network |
 | 1030 | Conflux | Conflux eSpace |
+| 1313161554 | NEAR | Aurora Mainnet |
 | 48900 | Zircuit Mainnet | Zircuit Mainnet |
 | 534352 | ETH | Scroll |
-| 1313161554 | NEAR | Aurora Mainnet |
-| 250 | FTM | Fantom Opera |
-| 1514 | DATA | Data Network |
-| 60808 | ETH | BOB |
-| 20250217 | Xphere | Xphere Mainnet |
 | 96 | KUB | KUB Mainnet |
+| 20250217 | Xphere | Xphere Mainnet |
+| 60808 | ETH | BOB |
+| 1514 | DATA | Data Network |
 | 169 | Manta Pacific | Manta Pacific Mainnet |
+| 250 | FTM | Fantom Opera |
 | 10088 | GT | Gate Layer |
 | 432204 | DEXALOT | Dexalot Subnet |
-| 1088 | ETH | Metis Andromeda Mainnet |
-| 2741 | Abstract | Abstract |
-| 592 | ASTR | Astar |
-| 50104 | Sophon | Sophon |
 | 40 | TLOS | Telos EVM Mainnet |
+| 1088 | ETH | Metis Andromeda Mainnet |
+| 592 | ASTR | Astar |
+| 2741 | Abstract | Abstract |
 | 33139 | apechain | ApeChain |
-| 288 | ETH | Boba Network |
-| 36900 | ADI | ADI Chain |
-| 1116 | Core | Core Blockchain Mainnet |
 | 4689 | iotex.io | IoTeX Network Mainnet |
+| 288 | ETH | Boba Network |
 | 105105 | Xertra | Xertra Mainnet |
 | 34443 | ETH | Mode |
 | 4337 | BEAM | Beam |
 | 97477 | ETH | Doma |
-| 5031 | SOMNIA | Somnia Mainnet |
-| 173 | ENI | ENI Mainnet |
+| 1116 | Core | Core Blockchain Mainnet |
 | 122 | FUSE | Fuse Mainnet |
-| 42 | LUKSO | LUKSO Mainnet |
-| 43111 | ETH | Hemi |
+| 173 | ENI | ENI Mainnet |
 | 204 | opBNB | opBNB Mainnet |
-| 88888 | CHZ | Chiliz Chain |
+| 5031 | SOMNIA | Somnia Mainnet |
+| 43111 | ETH | Hemi |
+| 36900 | ADI | ADI Chain |
 | 888 | WAN | Wanchain |
+| 88888 | CHZ | Chiliz Chain |
+| 42 | LUKSO | LUKSO Mainnet |
 | 321 | KCC | KCC Mainnet |
 | 7560 | Cyber | Cyber Mainnet |
 | 200901 | Bitlayer | Bitlayer Mainnet |
 | 3338 | peaq | peaq |
-| 388 | CronosZkEVMMainnet | Cronos zkEVM Mainnet |
 | 23294 | Sapphire | Oasis Sapphire |
-| 38833 | Igra | Igra Mainnet |
+| 388 | CronosZkEVMMainnet | Cronos zkEVM Mainnet |
 | 964 | Bittensor | Subtensor EVM |
-| 239 | TAC | TAC Mainnet |
-| 6900 | Nibiru | Nibiru cataclysm-1 |
+| 38833 | Igra | Igra Mainnet |
 | 42170 | ETH | Arbitrum Nova |
-| 8822 | IOTA EVM | IOTA EVM |
-| 361 | Theta | Theta Mainnet |
-| 19 | SGB | Songbird Canary-Network |
+| 6900 | Nibiru | Nibiru cataclysm-1 |
 | 7000 | ZetaChain | ZetaChain Mainnet |
-| 20 | ETH | Elastos Smart Chain |
+| 361 | Theta | Theta Mainnet |
+| 8822 | IOTA EVM | IOTA EVM |
+| 19 | SGB | Songbird Canary-Network |
 | 42262 | Emerald | Oasis Emerald |
+| 239 | TAC | TAC Mainnet |
+| 20 | ETH | Elastos Smart Chain |
 | 248 | Oasys | Oasys Mainnet |
-| 360 | ETH | Shape |
 | 9 | QUAI | Quai Mainnet |
-| 88 | Viction | Viction |
-| 167000 | ETH | Taiko |
-| 199 | BTTC | BitTorrent Chain Mainnet |
+| 360 | ETH | Shape |
 | 1100 | Dymension | Dymension |
 | 52014 | Electroneum | Electroneum Mainnet |
+| 88 | Viction | Viction |
+| 199 | BTTC | BitTorrent Chain Mainnet |
+| 167000 | ETH | Taiko |
 | 16661 | 0G | 0G Mainnet |
 | 106 | Velas | Velas EVM Mainnet |
-| 1 | ETC | Ethereum Classic |
 | 42766 | ZKFair | ZKFair Mainnet |
-| 1990 | QIEV3 | QIEMainnet |
-| 2345 | GOAT | GOAT Network |
+| 1 | ETC | Ethereum Classic |
 | 32769 | ZIL | Zilliqa 2 |
+| 1990 | QIEV3 | QIEMainnet |
 | 97741 | PEPU | PEPE Unchained |
-| 246 | Energy Web Chain | Energy Web Chain |
-| 1231 | Ultron | Ultron Mainnet |
+| 2345 | GOAT | GOAT Network |
 | 72957 | RLS | Rayls Mainnet |
+| 1231 | Ultron | Ultron Mainnet |
 | 570 | SYS | Rollux Mainnet |
 | 274 | LaChain | LaChain |
+| 246 | Energy Web Chain | Energy Web Chain |
 | 10000 | smartBCH | Smart Bitcoin Cash |
 | 2372 | BESC | BESC HYPERCHAIN |
-| 151 | RBN | Redbelly Network Mainnet |
-| 7777777 | ETH | Zora |
-| 39797 | NRG | Energi Mainnet |
 | 4488 | HYDRA | Hydra Chain |
+| 39797 | NRG | Energi Mainnet |
+| 7777777 | ETH | Zora |
+| 151 | RBN | Redbelly Network Mainnet |
 | 1440000 | XRPL | XRPL EVM |
+| 50104 | Sophon | Sophon |
 | 1890 | Lightlink Phoenix Mainnet | Lightlink Phoenix Mainnet |
-| 698 | Matchain | Matchain |
 | 329 | VBC | VirBiCoin |
-| 648 | ACE | Endurance Smart Chain Mainnet |
+| 698 | Matchain | Matchain |
 | 383414847825 | ZENIQ | Zeniq |
 | 35441 | Q | Q Mainnet |
 | 60 | GO | GoChain |
 | 207 | VC | VinuChain |
 | 714 | Eden | Eden |
 | 47763 | Neo X | Neo X Mainnet |
-| 61803 | Etica Protocol (ETI/EGAZ) | Etica Mainnet |
 | 2121217 | GGCHAIN | GGCHAIN Mainnet |
 | 32520 | Brise | Bitgert Mainnet |
-| 58 | Ontology | Ontology Mainnet |
 | 254 | SWAN | Swan Chain Mainnet |
+| 58 | Ontology | Ontology Mainnet |
 | 1907 | BITCI | Bitcichain Mainnet |
 | 41923 | EDU Chain | EDU Chain |
+| 61803 | Etica Protocol (ETI/EGAZ) | Etica Mainnet |
 | 7200 | exSat | exSat Mainnet |
-| 2410 | K2 | K2 Mainnet |
-| 484 | CAMP | Camp Network Mainnet |
 | 8668 | Hela | Hela Official Runtime Mainnet |
+| 484 | CAMP | Camp Network Mainnet |
+| 648 | ACE | Endurance Smart Chain Mainnet |
 | 46 | darwinia | Darwinia Network |
 | 81 | JOC | Japan Open Chain Mainnet |
 | 11235 | Haqq | Haqq Network |
@@ -206,6 +206,7 @@
 | 1 | ETI | EtherInc |
 | 103 | Worldland | WorldLand Mainnet |
 | 108 | TT | ThunderCore Mainnet |
+| 110 | SWISS | SwissLedger |
 | 111 | ETL | EtherLite Chain |
 | 112 | Coinbit | Coinbit Mainnet |
 | 113 | Dehvo | Dehvo |
@@ -291,6 +292,7 @@
 | 293 | DCOIN | DaVinci |
 | 297 | Hedera | Hedera Previewnet |
 | 298 | Hedera | Hedera Localnet |
+| 299 | YOA | Yoa Mainnet |
 | 305 | ZKSats | ZKSats Mainnet |
 | 308 | Furtheon Network | Furtheon |
 | 311 | OMAX Chain | Omax Mainnet |
@@ -320,8 +322,11 @@
 | 428 | Geso Verse | Geso Verse |
 | 432 | nutriemp-chain | NutriEmp Chain |
 | 434 | BYC | Boyaa |
+| 454 | TSX | TSX Bastion |
+| 455 | TSX | TSX Horizon |
 | 456 | ARZIO | ARZIO Chain |
 | 466 | AppChain | AppChain |
+| 469 | SNRG | Synergy Mainnet-beta |
 | 478 | form | Form Network |
 | 480 | ETH | World Chain |
 | 481 | SCI | SciMatic |
@@ -374,7 +379,6 @@
 | 753 | rivalz | Rivalz |
 | 766 | QOM | QL1 |
 | 777 | cheapETH | cheapETH |
-| 786 | MAAL | MAAL Chain |
 | 787 | ACA | Acala Network |
 | 789 | ETH | Patex |
 | 800 | Lucid | Lucid Blockchain |
@@ -602,6 +606,7 @@
 | 2306 | ebro | Ebro Network |
 | 2309 | Arevia | Arevia |
 | 2310 | CRATD2C | CratD2C |
+| 2325 | MCN | MCN Blockchain |
 | 2330 | mainnet | Altcoinchain |
 | 2332 | SOMA | SOMA Network Mainnet |
 | 2340 | Atleta Testnet Olympia | Atleta Olympia |
@@ -610,6 +615,7 @@
 | 2366 | KiteAI | KiteAI |
 | 2383 | AEVA | Aeva Mainnet |
 | 2400 | TCG Verse | TCG Verse Mainnet |
+| 2410 | K2 | K2 Mainnet |
 | 10 | XODEX | XODEX |
 | 2420 | rufus | Rufus |
 | 2425 | KCC | King Of Legends Mainnet |
@@ -802,6 +808,7 @@
 | 7518 | MEVerse | MEVerse Chain Mainnet |
 | 7531 | ROME | Rome Rubicon Mainnet |
 | 7576 | ADIL | Adil Chain V2 Mainnet |
+| 7599 | SKYX | SkyX Network |
 | 7668 | TRN | The Root Network - Mainnet |
 | 7676 | RNR | Racaille Smart Chain |
 | 7685 | SOVL1 | SOVL1 Mainnet |
@@ -1040,7 +1047,9 @@
 | 26483 | DUCX | DucatusX |
 | 26514 | horizen | Horizen Mainnet |
 | 26600 | HTZ | Hertz Network Mainnet |
+| 26800 | ANT | ANT CHAIN |
 | 26863 | OasisChain | OasisChain Mainnet |
+| 27600 | ARM | ArmChain Mainnet |
 | 27827 | ZEROONEMAI | zeroone Mainnet Subnet |
 | 28125 | XferChain Mainnet | XferChain Mainnet |
 | 28518 | Vizing Mainnet | Vizing Mainnet |
@@ -1076,6 +1085,7 @@
 | 39815 | OHO | OHO Mainnet |
 | 40000 | DIVC | DIV Chain |
 | 41001 | MAROO | Maroo Preview |
+| 41234 | BWSC | Bluewolfchain Mainnet |
 | 41455 | Aleph Zero EVM | Aleph Zero EVM |
 | 41500 | Opulent-X | Opulent-X BETA |
 | 42001 | 42001 | PMON Chain |
@@ -1115,6 +1125,8 @@
 | 50366 | ASH | ASHCHAIN |
 | 50888 | Erbie | Erbie Mainnet |
 | 51712 | SRDX | Sardis Mainnet |
+| 51888 | Memento | Memento Mainnet |
+| 52401 | QU | Quinvium |
 | 53147 | RL1 | Regulated Layer One |
 | 53277 | DOID | DOID |
 | 53456 | BirdLayer | BirdLayer |
@@ -1244,7 +1256,7 @@
 | 100611 | MONSOON ALPHA | Monsoon Alpha |
 | 101003 | Socotra JUNE-Chain | Socotra JUNE-Chain |
 | 101010 | GTN | Global Trust Network |
-| 101088 | XITCOIN | Xitcoin |
+| 101088 | XITCOIN | Xitchain |
 | 101101 | VORD | Vordium |
 | 1 | crystal | Crystaleum |
 | 104566 | KaspaClassic | KaspaClassic Mainnet |
@@ -1255,6 +1267,7 @@
 | 112358 | METAO | Metachain One Mainnet |
 | 121224 | Fushuma | Fushuma |
 | 121525 | NOVA | Ethernova Mainnet |
+| 122776 | ACE | ACE Chain |
 | 123321 | Gemchain | Gemchain |
 | 131419 | ETND | ETND Chain Mainnets |
 | 142857 | ICPlaza | ICPlaza Mainnet |
@@ -1273,6 +1286,7 @@
 | 197197 | ALCHEMY | Alchemy L2 |
 | 200200 | Zoo | Zoo Mainnet |
 | 200625 | AKA | Akroma |
+| 200989 | MMIX | MMIX Mainnet |
 | 1 | Alaya | Alaya Mainnet |
 | 201804 | MYTH | Mythical Chain |
 | 202202 | Bethel | Bethel Sydney |
@@ -1328,6 +1342,7 @@
 | 103090 | kek | Kekchain |
 | 431140 | Unified | Markr Go |
 | 440017 | Graphite | Graphite Mainnet |
+| 444777 | ENK | EnteleKRON Mainnet |
 | 473861 | ultrapro | Ultra Pro Mainnet |
 | 474142 | OpenChain | OpenChain Mainnet |
 | 504441 | PDA | Playdapp Network |
@@ -1345,7 +1360,6 @@
 | 651940 | ALL | ALL Mainnet |
 | 660279 | XAI | Xai Mainnet |
 | 668668 | CNW | Conwai Mainnet |
-| 685689 | Gensyn | Gensyn Mainnet |
 | 686868 | WON | Won Network |
 | 698369 | Primea Network Mainnet | Primea Network Mainnet |
 | 706883 | Fidesinnova | Fidesinnova |
@@ -1403,6 +1417,7 @@
 | 2640162 | WTC | Winmar Tech Chain |
 | 2702128 | Xterio | Xterio Chain (ETH) |
 | 3132023 | Sahara | Sahara AI |
+| 3690369 | Pagachain | Pagachain |
 | 4000003 | ETH | AltLayer Zero Gas Network |
 | 4278608 | Arcadia | Arcadia Mainnet |
 | 4281033 | WCal | Worlds Caldera |
@@ -1517,6 +1532,7 @@
 | 2716446429837000 | dchainmainnet | DCHAIN |
 | 2716446429837001 | DFFC | DuckFourFourChain |
 | 10001 | ETHW | ETHW-mainnet |
+| 10002 | DMX | DaimoX One |
 | 101001000 | PRISMO | Prismo Glassnet |
 | 10121 | OZONE | Ozone Mainnet |
 | 1020 | Nura | Nura Chain |
@@ -1682,11 +1698,11 @@
 | 326663 | DComm | DComm Mainnet |
 | 327 | GOLIATH | Goliath |
 | 32904 | ECX | Snowside |
-| 33000 | ZERO | Zero Beacon |
-| 33001 | ZERO | Zero System Zone |
-| 33002 | ZERO | Zero Interop Zone |
-| 33003 | ZERO | LayerZero ATLAS |
-| 33004 | ZERO | Zero Private Zone |
+| 33000 | ZERO | Zero [Beacon Chain] |
+| 33001 | ZERO | Zero [System Zone] |
+| 33002 | ZERO | Zero [EVM Zone] |
+| 33003 | ZERO | Zero [ATLAS] |
+| 33004 | ZERO | Zero [Payments Zone] |
 | 3303 | QBC | Qubitcoin |
 | 3318 | VORA | VORA Chain |
 | 33303 | QOM | QOM |
@@ -1729,6 +1745,7 @@
 | 4612 | hsphere-private-4612 | HashSphere Private Network 4612 |
 | 463 | AREUM | Areum Mainnet |
 | 4663 | Robinhood Chain | Robinhood Chain |
+| 46630022 | SPCX | SPCX Chain Mainnet |
 | 47294 | TXCL | TradeXcele |
 | 47382916 | UNP | Unipoly Chain Mainnet |
 | 478549 | MTX | MintraxChain |
@@ -1746,7 +1763,6 @@
 | 5108 | ANC | AnyChain |
 | 511 | FYRO | FyroChain Mainnet |
 | 5151706 | LOOT | Loot Mainnet |
-| 51888 | Memento | Memento Mainnet |
 | 5200 | SBTC | SilverBitcoin |
 | 52924 | LazAI | LazAI Mainnet |
 | 53 | Plato | Plato Mainnet |
@@ -1778,17 +1794,18 @@
 | 6533 | Kalichain | Kalichain |
 | 65536001 | Sovra | Sovra |
 | 6623 | OMAChain | OMAChain Mainnet |
-| 6714 | ANUBIS | ANUBIS Mainnet |
 | 6736 | VEX | Vexanium Mainnet |
 | 677 | BOT | BOT Chain Mainnet |
 | 677868 | Aztec | Aztec Mainnet |
 | 68414 | Henesys | Henesys |
+| 685689 | Gensyn | Gensyn Mainnet |
 | 6923 | LUST | LUST Chain |
 | 69670 | ETO | ETO L1 |
 | 70003 | PYRA | Pyra Chain |
 | 70007 | SEVEN | Seven Chain |
 | 7000700 | JMDT | JMDT Mainnet |
 | 70101 | EKI | EKI Chain |
+| 7011 | LLTC | LinkLooot Mainnet |
 | 704851 | MARS | Mars Chain |
 | 7084 | Growfitter | Growfitter Mainnet |
 | 710520 | DRAMA | Drama |
@@ -1819,6 +1836,7 @@
 | 7820 | PTB | Portal-To-Bitcoin Mainnet |
 | 784 | Ritual Network | Ritual Network |
 | 7847 | HYVE | HyveChain |
+| 7872 | NVNM | NVNM Chain Mainnet |
 | 7890 | PC | Panchain Mainnet |
 | 7932 | UNIVEX | Univex Network |
 | 79479957 | SXR | SX Toronto Network |
@@ -1839,8 +1857,10 @@
 | 8721 | EBC | EB-Chain |
 | 8765 | WARD | Warden |
 | 8770570 | DEV | daventre Chain |
+| 8800 | AZE | Azore Mainnet |
 | 88088 | PLUS | PLUS Mainnet |
 | 882026 | WRG | Warga Network L1 |
+| 886229927 | Memento | Memento Mainnet |
 | 88788 | PTEK | PropTech Mainnet |
 | 88868 | QTS | QTSCHAIN Mainnet |
 | 890 | MARS | Marschain |
@@ -1874,28 +1894,29 @@
 | 421613 | ETH | Arbitrum Goerli |
 | 421614 | ETH | Arbitrum Sepolia |
 | 10143 | MON | Monad Testnet |
-| 1 | AVAX | Avalanche Fuji Testnet |
 | 11155420 | ETH | OP Sepolia Testnet |
+| 1 | AVAX | Avalanche Fuji Testnet |
 | 5042002 | arc-testnet | Arc Testnet |
 | 9746 | Plasma | Plasma Testnet |
-| 114 | FLR | Flare Testnet Coston2 |
 | 1952 | X Layer | X Layer Testnet |
+| 2526 | ANUBIS | ANUBIS Testnet |
+| 2201 | stable | Stable Testnet |
+| 114 | FLR | Flare Testnet Coston2 |
 | 5001 | ETH | Mantle Testnet |
 | 5003 | ETH | Mantle Sepolia Testnet |
 | 50002 | ETH | Mantle Hoodi Testnet |
-| 2201 | stable | Stable Testnet |
 | 688688 | Pharos | Pharos Testnet |
 | 42431 | Tempo | Tempo Testnet |
 | 338 | CRO | Cronos Testnet |
 | 2710 | ETH | Morph Testnet |
 | 2910 | ETH | Morph Hoodi |
-| 31 | Rootstock | Rootstock Testnet |
 | 31611 | Mezo Testnet | Mezo Testnet |
-| 943 | t4PLS | PulseChain Testnet v4 |
+| 31 | Rootstock | Rootstock Testnet |
 | 296 | Hedera | Hedera Testnet |
+| 943 | t4PLS | PulseChain Testnet v4 |
+| 98867 | PLUME Testnet | Plume Testnet |
 | 59140 | ETH | Linea Goerli |
 | 59141 | ETH | Linea Sepolia |
-| 98867 | PLUME Testnet | Plume Testnet |
 | 2523 | FRAX | Fraxtal Hoodi Testnet |
 | 1301 | ETH | Unichain Sepolia Testnet |
 | 14601 | sonic-testnet | Sonic Testnet |
@@ -1905,56 +1926,56 @@
 | 545 | Flow | Flow EVM Testnet |
 | 5115 | Citrea | Citrea Testnet |
 | 13473 | Immutable zkEVM | Immutable zkEVM Testnet |
-| 300 | ETH | zkSync Sepolia Testnet |
 | 1946 | ETH | Soneium Testnet Minato |
+| 300 | ETH | zkSync Sepolia Testnet |
 | 6343 | MegaETH | MegaETH Testnet |
-| 534351 | ETH | Scroll Sepolia Testnet |
 | 1313161555 | NEAR | Aurora Testnet |
-| 808813 | ETH | BOB Sepolia |
-| 1998991 | Xphere Testnet | Xphere Testnet |
+| 534351 | ETH | Scroll Sepolia Testnet |
 | 25925 | KUB | KUB Testnet |
+| 1998991 | Xphere Testnet | Xphere Testnet |
+| 808813 | ETH | BOB Sepolia |
 | 3441005 | Manta Pacific | Manta Pacific Testnet |
 | 3441006 | Manta Pacific | Manta Pacific Sepolia Testnet |
 | 432201 | DEXALOT | Dexalot Subnet Testnet |
-| 11124 | Abstract Sepolia Testnet | Abstract Sepolia Testnet |
-| 531050104 | Sophon Testnet | Sophon Testnet |
 | 41 | TLOS | Telos EVM Testnet |
-| 1115 | Core | Core Blockchain Testnet |
+| 11124 | Abstract Sepolia Testnet | Abstract Sepolia Testnet |
 | 4690 | iotex.io | IoTeX Network Testnet |
 | 919 | ETH | Mode Testnet |
 | 13337 | BEAM | Beam Testnet |
 | 97476 | ETH | Doma Testnet |
-| 50312 | Somnia | Somnia Testnet |
-| 174 | ENI | ENI Testnet |
+| 1115 | Core | Core Blockchain Testnet |
 | 12001 | Fuse | Fuse Testnet |
-| 4201 | LUKSO Testnet | LUKSO Testnet |
-| 743111 | ETH | Hemi Sepolia |
+| 174 | ENI | ENI Testnet |
 | 5611 | opBNB | opBNB Testnet |
+| 50312 | Somnia | Somnia Testnet |
+| 743111 | ETH | Hemi Sepolia |
+| 4201 | LUKSO Testnet | LUKSO Testnet |
 | 322 | KCC | KCC Testnet |
 | 111557560 | Cyber | Cyber Testnet |
 | 200810 | Bitlayer | Bitlayer Testnet |
-| 240 | CronosZkEVMTestnet | Cronos zkEVM Testnet |
 | 23295 | Sapphire | Oasis Sapphire Testnet |
-| 38836 | Igra | Igra Testnet |
+| 240 | CronosZkEVMTestnet | Cronos zkEVM Testnet |
 | 945 | Bittensor | Subtensor EVM Testnet |
-| 1075 | IOTA EVM | IOTA EVM Testnet |
-| 365 | Theta | Theta Testnet |
+| 38836 | Igra | Igra Testnet |
 | 7001 | ZetaChain | ZetaChain Testnet |
-| 21 | ETH | Elastos Smart Chain Testnet |
+| 365 | Theta | Theta Testnet |
+| 1075 | IOTA EVM | IOTA EVM Testnet |
 | 42261 | Emerald | Oasis Emerald Testnet |
+| 21 | ETH | Elastos Smart Chain Testnet |
 | 9372 | Oasys | Oasys Testnet |
 | 11011 | ETH | Shape Sepolia Testnet |
+| 5201420 | Electroneum | Electroneum Testnet |
 | 89 | Viction | Viction Testnet |
 | 167013 | ETH | Taiko Hoodi |
-| 5201420 | Electroneum | Electroneum Testnet |
 | 43851 | ETH | ZKFair Testnet |
 | 33101 | ZIL | Zilliqa 2 Testnet |
 | 1230 | Ultron | Ultron Testnet |
 | 57000 | SYS | Rollux Testnet |
-| 153 | RBN | Redbelly Network Testnet |
-| 999999999 | ETH | Zora Sepolia Testnet |
-| 49797 | NRG | Energi Testnet |
 | 8844 | HYDRA | Hydra Chain Testnet |
+| 49797 | NRG | Energi Testnet |
+| 999999999 | ETH | Zora Sepolia Testnet |
+| 153 | RBN | Redbelly Network Testnet |
+| 531050104 | Sophon Testnet | Sophon Testnet |
 | 699 | Matchain | Matchain Testnet |
 | 35443 | Q | Q Testnet |
 | 31337 | GO | GoChain Testnet |
@@ -1965,9 +1986,8 @@
 | 1908 | TBITCI | Bitcichain Testnet |
 | 656476 | EDU Chain Testnet | EDU Chain Testnet |
 | 839999 | exSat | exSat Testnet |
-| 2512 | K2 | K2 Testnet |
-| 325000 | ETH | Camp Network Testnet V2 |
 | 666888 | Hela | Hela Official Runtime Testnet |
+| 325000 | ETH | Camp Network Testnet V2 |
 | 10081 | JOCT | Japan Open Chain Testnet |
 | 3 | ETH | Ropsten |
 | 4 | ETH | Rinkeby |
@@ -1993,7 +2013,6 @@
 | 104 | tKLC | Kaiba Lightning Chain Testnet |
 | 105 | Web3Games | Web3Games Devnet |
 | 107 | NTN | Nebula Testnet |
-| 110 | XPR | Proton Testnet |
 | 118 | Arcology | Arcology Testnet |
 | 120 | ENULS | ENULS Testnet |
 | 125 | OYchain | OYchain Testnet |
@@ -2054,6 +2073,7 @@
 | 420 | ETH | Optimism Goerli Testnet |
 | 443 | ETH | Ten Testnet |
 | 444 | ETH | Synapse Chain Testnet |
+| 445 | TSX | TSX Testnet |
 | 462 | Areon | Areon Network Testnet |
 | 475 | zkXPLA | zkXPLA Testnet |
 | 1001 | CAM | Columbus Test Network |
@@ -2205,6 +2225,7 @@
 | 2061 | ZIG | ZIGChain Testnet |
 | 2101 | ECO | Ecoball Testnet Espuma |
 | 2124 | MP1 Dubai-Testnet | Metaplayerone Dubai Testnet |
+| 2129 | Memento | Memento Testnet |
 | 2136 | BIGSB Testnet | BigShortBets Testnet |
 | 21 | dfiometatest | Defi Oracle Meta Testnet |
 | 2141 | Oneness-Testnet | Oneness TestNet |
@@ -2226,6 +2247,7 @@
 | 2442 | Polygon | Polygon zkEVM Cardona Testnet |
 | 2458 | HYBRID | Hybrid Chain Network Testnet |
 | 2484 | u2u | Unicorn Ultra Nebulas Testnet |
+| 2512 | K2 | K2 Testnet |
 | 2613 | EZC | EZChain C-Chain Testnet |
 | 2648 | AILayer | AILayer Testnet |
 | 2730 | ETH | XR Sepolia |
@@ -2233,6 +2255,7 @@
 | 2810 | ETH | Morph Holesky |
 | 2941 | XEN | Xenon Chain Testnet |
 | 2967 | AXON | AXON Finance Testnet |
+| 2990 | YOA | Yoa Testnet |
 | 3033 | REBUS | Rebus Testnet |
 | 3084 | XL Network Testnet | XL Network Testnet |
 | 3110 | SatoshiVM | SatoshiVM Testnet |
@@ -2390,6 +2413,7 @@
 | 9876 | BinaryChain | BinaryChain Testnet |
 | 9899 | arena-z-testnet | Arena-Z-Testnet |
 | 9966 | UXER | UXER TESTNET NETWORK |
+| 9969 | SNRG | Synergy Testnet |
 | 9977 | tMIND | Mind Smart Chain Testnet |
 | 9989 | EGGY | EGGY Chain Testnet |
 | 9997 | ETH | AltLayer Testnet |
@@ -2486,6 +2510,7 @@
 | 27125 | XferChain Testnet | XferChain Testnet |
 | 27181 | KLAOS Nova | KLAOS Nova |
 | 27483 | ETH | Nanon Sepolia |
+| 27601 | ARM | ArmChain Testnet |
 | 28282 | TRCT | TractSafe Testnet |
 | 28516 | Vizing Testnet | Vizing Testnet |
 | 28528 | ETH | Optimism Bedrock (Goerli Alpha Testnet) |
@@ -2532,6 +2557,7 @@
 | 51178 | ETH | Lumoz Testnet Alpha |
 | 52225 | CytonicSL | Cytonic Settlement Layer Testnet |
 | 52226 | CytonicEVM | Cytonic Ethereum Testnet |
+| 52402 | QU | Quinvium Testnet |
 | 53302 | ETH | Superseed Sepolia Testnet |
 | 53457 | DODOchain | DODOchain testnet |
 | 54004 | SHN | Shinerium Testnet |
@@ -2641,7 +2667,7 @@
 | 99998 | USC | UB Smart Chain(testnet) |
 | 99999 | ADI | ADI Network AB Testnet |
 | 100010 | VeChain | VeChain Testnet |
-| 101089 | XITCOIN | Xitcoin Testnet |
+| 101089 | XITCOIN | Xitchain Testnet |
 | 101102 | VORD | Vordium Testnet |
 | 101122 | IMA | Intain Markets Testnet |
 | 103454 | MASA | Masa Testnet |
@@ -2663,6 +2689,7 @@
 | 121212 | ROME | Rome Esquiline Devnet |
 | 121213 | ROME | Rome Subura Devnet |
 | 121214 | ROME | Rome Martius Testnet |
+| 122766 | ACE | ACE Chain Testnet |
 | 123456 | ADIL | ADIL Devnet |
 | 124832 | Mitosis Testnet | Mitosis Testnet |
 | 129399 | Tatara | Tatara Testnet |
@@ -2689,6 +2716,8 @@
 | 200000 | FAIT | xFair.AI Testnet |
 | 200101 | milkTAda | Milkomeda C1 Testnet |
 | 200202 | milkTAlgo | Milkomeda A1 Testnet |
+| 200934 | MMIX | MMIX Devnet |
+| 200955 | MMIX | MMIX Testnet |
 | 1 | Alaya | Alaya Dev Testnet |
 | 202020 | tDSC | Decimal Smart Chain Testnet |
 | 202105 | DuckChain | DuckChain Testnet |
@@ -2793,6 +2822,7 @@
 | 1100789 | NetMind | Netmind Chain Testnet |
 | 1212101 | 1MoneyNetwork | 1Money Network Testnet |
 | 1212111 | 1MoneySidechain | 1Money Sidechain Testnet |
+| 1234571 | PRIMIUM | Primium Testnet |
 | 1261120 | ETH | zKatana |
 | 1337702 | ETH | Kintsugi |
 | 1398243 | Automata Testnet | Automata Testnet |
@@ -2858,6 +2888,7 @@
 | 33772211 | XOC | Xone Testnet |
 | 37084624 | lanky-ill-funny-testnet | SKALE Nebula Hub Testnet |
 | 43214913 | MAI | maistestsubnet |
+| 44477701 | ENK | EnteleKRON Testnet |
 | 50591822 | stavanger | Stavanger Public Testnet |
 | 52027080 | tDTBC | Deviant Token Blockchain Testnet |
 | 52164803 | Fluence Testnet | Fluence Testnet |
@@ -2970,6 +3001,7 @@
 | 19251925 | Tipschain TESTNET | Tipschain TESTNET |
 | 19416 | IGRA | Igra Caravel Testnet |
 | 19517 | Smart Technology Chain | Smart Technology Chain Testnet |
+| 19890 | BAV | BAV Testnet |
 | 200024 | NOS | NitroGraph Testnet |
 | 20011 | MANDALA | Mandala Chain Testnet |
 | 20033 | AGLS | Aglais Testnet (Quip Network) |
@@ -2986,19 +3018,18 @@
 | 21022 | Flashnet | Flashnet Testnet |
 | 2107 | IBVM Testnet | IBVM Testnet |
 | 21270 | Autheo | Autheo Testnet |
-| 2129 | Memento | Memento Testnet |
 | 21519080 | TJR | Tajirchain Devnet |
 | 22052010 | NOWA | Nowa Testnet |
 | 22225 | CLES | Celes Testnet |
 | 222888 | Moca Chain | Moca Chain Testnet |
 | 2443 | HAUS | Haus Chain Testnet |
 | 2517 | SVPTEST | SVP Chain Testnet |
-| 2526 | ANUBIS | ANUBIS Testnet |
 | 259251 | KUB | KUB Layer 2 Testnet |
 | 2692 | SPLD-TESTNET | Splendor Testnet |
 | 2700 | ORB | Orbinum Testnet |
 | 2718281 | PRV | PrivateRounds Testnet |
 | 278701 | Creator Chain | Creator Chain Testnet |
+| 28482 | Gensyn | Gensyn Testnet |
 | 28802 | TCENT | Incentiv Testnet |
 | 299892 | t1 | t1 Testnet |
 | 30181 | tAIC | AICChain Testnet |
@@ -3018,11 +3049,11 @@
 | 4221 | GenLayer | GenLayer Testnets |
 | 4227 | Hashfire Testnet | Hashfire Testnet |
 | 430 | Dchain | D Testnet |
-| 43000 | ZERO | Zero Beacon Testnet |
-| 43001 | ZERO | Zero System Zone Testnet |
-| 43002 | ZERO | Zero Interop Zone Testnet |
-| 43003 | ZERO | LayerZero ATLAS Testnet |
-| 43004 | ZERO | Zero Private Zone Testnet |
+| 43000 | ZERO | Zero [Beacon Chain] Testnet |
+| 43001 | ZERO | Zero [System Zone] Testnet |
+| 43002 | ZERO | Zero [EVM Zone] Testnet |
+| 43003 | ZERO | Zero [ATLAS] Testnet |
+| 43004 | ZERO | Zero [Payments Zone] Testnet |
 | 4441 | Liteforge | LitVM Liteforge Testnet |
 | 4442 | DEN | Denergy Testnet |
 | 45578 | RIC | Riche Chain Testnet |
@@ -3079,6 +3110,8 @@
 | 843843 | GNET | Galactica Testnet |
 | 853211 | ETH | HAQQ Testethiq (L2 Sepolia Testnet) |
 | 8700 | Autonomys EVM Chronos | Autonomys Chronos Testnet |
+| 88001 | AZE | Azore Testnet Floripa |
+| 88288 | Memento | Memento Testnet |
 | 91273001 | SHNZ | Shinzo Testnet |
 | 9194 | XYB | Xyberchain Testnet |
 | 920 | Fenine | Fenine Testnet |
