@@ -60,9 +60,9 @@ I build things that work — from backend systems and APIs to infrastructure and
 [![Credly](https://img.shields.io/badge/Credly-Certifications-green?logo=credly&logoColor=white&style=flat-square)](https://www.credly.com/users/kelvin-yuli-andrian/badges)
 
 <!-- feed start -->
+- Dec 06 - [Burning a C64 KERNAL on an actual C64](https://www.youtube.com/watch?v=2uAHMyOmTH4)
 - Dec 04 - [Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?](https://soghoian.net/blog/silence-at-nist-panic-on-x/)
 - Dec 01 - [Bang Paths, Usenet, and vi: Open Source Before the Web](https://www.youtube.com/watch?v=0B9opgQTWXQ)
 - Nov 29 - [Tektronix TDS3000(B) Rotary Encoder Repair](https://tomverbeure.github.io/2026/11/28/TDS3000-Rotary-Encoder-Repair.html)
 - Nov 26 - [UI style guides](https://aresluna.org/ui-style-guides/)
-- Nov 25 - [Sodium-ion batteries approach cost parity with LFP, with 70 GWh covered by supply agreements](https://www.pv-magazine.com/2026/11/06/sodium-ion-batteries-approach-cost-parity-with-lfp-with-70-gwh-covered-by-supply-agreements/)
 <!-- feed end -->
