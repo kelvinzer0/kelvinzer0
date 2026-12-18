@@ -60,9 +60,9 @@ I build things that work — from backend systems and APIs to infrastructure and
 [![Credly](https://img.shields.io/badge/Credly-Certifications-green?logo=credly&logoColor=white&style=flat-square)](https://www.credly.com/users/kelvin-yuli-andrian/badges)
 
 <!-- feed start -->
+- Dec 18 - [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
 - Dec 17 - [Was the Sun Ultra 60 the Beginning of the End for the UNIX Workstation?](https://www.youtube.com/watch?v=Y49huA4OHmc)
 - Dec 17 - [Restoring a 1999 iBook G3 To Run On Battery Power - DIY Battery (2025)](https://www.youtube.com/watch?v=zGkUa2InwdE)
 - Dec 15 - [95 reasons for having your own website](https://bellkiosk.website/blog/reasons-to-website.html)
 - Dec 13 - [Giving AI Delivery Robots Firearms Results in Terrifying Behavior](https://futurism.com/artificial-intelligence/giving-ai-delivery-robots-firearms-terrifying-behavior)
-- Dec 13 - [Walkipedia](https://www.neil-scott.com/localwiki/)
 <!-- feed end -->
