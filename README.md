@@ -60,9 +60,9 @@ I build things that work — from backend systems and APIs to infrastructure and
 [![Credly](https://img.shields.io/badge/Credly-Certifications-green?logo=credly&logoColor=white&style=flat-square)](https://www.credly.com/users/kelvin-yuli-andrian/badges)
 
 <!-- feed start -->
+- Dec 20 - [Advent of Computing: Episode 197 - Did IBM Invent Word Processing?](https://adventofcomputing.libsyn.com/episode-197-did-ibm-invent-word-processing)
 - Dec 20 - [I made a film in Excel - YouTube](https://www.youtube.com/watch?v=sz_vI8V_k1E)
 - Dec 20 - [Safe Cracking with Feynman (2013)](https://www.youtube.com/watch?v=Waw11zhaKSk)
 - Dec 19 - [The Enshittification Index: every time big tech made it worse, dated and sourced](https://enshittification.peng.ly/)
 - Dec 18 - [ssh2shell](https://ssh2shell.com/)
-- Dec 18 - [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
 <!-- feed end -->
