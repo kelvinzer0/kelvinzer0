@@ -60,9 +60,9 @@ I build things that work — from backend systems and APIs to infrastructure and
 [![Credly](https://img.shields.io/badge/Credly-Certifications-green?logo=credly&logoColor=white&style=flat-square)](https://www.credly.com/users/kelvin-yuli-andrian/badges)
 
 <!-- feed start -->
+- Dec 22 - [Battery Bombed Macintosh Classic Resurrections (2022)](https://ameblo.jp/keroxiee1016/entry-12774403327.html)
 - Dec 21 - [Freedom of Association counts for your forge](https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge)
 - Dec 21 - [X.Org Is Alive and Just Released Its First Major X Server Update in Five Years](https://linuxiac.com/x-org-is-alive-and-just-released-its-first-major-x-server-update-in-five-years/)
 - Dec 20 - [Advent of Computing: Episode 197 - Did IBM Invent Word Processing?](https://adventofcomputing.libsyn.com/episode-197-did-ibm-invent-word-processing)
 - Dec 20 - [I made a film in Excel - YouTube](https://www.youtube.com/watch?v=sz_vI8V_k1E)
-- Dec 20 - [Safe Cracking with Feynman (2013)](https://www.youtube.com/watch?v=Waw11zhaKSk)
 <!-- feed end -->
