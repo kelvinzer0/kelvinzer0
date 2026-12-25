@@ -60,9 +60,9 @@ I build things that work — from backend systems and APIs to infrastructure and
 [![Credly](https://img.shields.io/badge/Credly-Certifications-green?logo=credly&logoColor=white&style=flat-square)](https://www.credly.com/users/kelvin-yuli-andrian/badges)
 
 <!-- feed start -->
+- Dec 25 - [USB50 - Cassette 50 Reboot project - ZX Spectrum](https://www.youtube.com/watch?v=FdhRB7q2mZI)
 - Dec 24 - [Organisms found in ancient charcoal appear to be like no other kind of life](https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/)
 - Dec 22 - [Battery Bombed Macintosh Classic Resurrections (2022)](https://ameblo.jp/keroxiee1016/entry-12774403327.html)
 - Dec 21 - [Freedom of Association counts for your forge](https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge)
 - Dec 21 - [X.Org Is Alive and Just Released Its First Major X Server Update in Five Years](https://linuxiac.com/x-org-is-alive-and-just-released-its-first-major-x-server-update-in-five-years/)
-- Dec 20 - [Advent of Computing: Episode 197 - Did IBM Invent Word Processing?](https://adventofcomputing.libsyn.com/episode-197-did-ibm-invent-word-processing)
 <!-- feed end -->
