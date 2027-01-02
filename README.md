@@ -60,9 +60,9 @@ I build things that work — from backend systems and APIs to infrastructure and
 [![Credly](https://img.shields.io/badge/Credly-Certifications-green?logo=credly&logoColor=white&style=flat-square)](https://www.credly.com/users/kelvin-yuli-andrian/badges)
 
 <!-- feed start -->
+- Jan 02 - [Eclipse of reason: debunking speculative anticipatory behavior in trees - Trends in plant science](https://www.cell.com/trends/plant-science/fulltext/S1360-1385(25)00355-3?et_cid=6163157)
 - Jan 01 - [Welcome to the Public Domain in 2027 - Internet Archive](https://blog.archive.org/2026/12/31/welcome-to-the-public-domain-in-2027/)
 - Dec 30 - [Private Equity Vet: Who Owns Your Veterinary Practice?](https://privateequityvet.org)
 - Dec 25 - [USB50 - Cassette 50 Reboot project - ZX Spectrum](https://www.youtube.com/watch?v=FdhRB7q2mZI)
 - Dec 24 - [Organisms found in ancient charcoal appear to be like no other kind of life](https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/)
-- Dec 22 - [Battery Bombed Macintosh Classic Resurrections (2022)](https://ameblo.jp/keroxiee1016/entry-12774403327.html)
 <!-- feed end -->
